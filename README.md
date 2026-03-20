@@ -190,7 +190,7 @@ Esta es la política de retorno (o política inversa). Es el complemento necesar
 
 ## Configuracion del Cliente Windows
 -----
-Para hacer esta parte hay que hacer algo muy importante y es que tenemos que usar una version del Forticlient antigua por que la ultima version va a tratar de negociar la concion VPN con los ultimos algoritmos criptograficos. Y esto es un problema debido a nuestra configuracion de la VPN que usamos los algoritmos DES y SHA1 para establecer la comunicion VPN.
+Para hacer esta parte hay que hacer algo muy importante y es que tenemos que usar una version del Forticlient antigua por que la ultima version va a tratar de negociar la conexión VPN con los ultimos algoritmos criptograficos. Y esto es un problema debido a nuestra configuracion de la VPN que usamos los algoritmos DES y SHA1 para establecer la comunicion VPN.
 
 La solucion que encontre esta aquí:
 
